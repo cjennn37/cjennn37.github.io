@@ -59,11 +59,17 @@ p {
   letter-spacing: -0.02em;
 }
 
+.position {
+    color: #64676e;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
 /* header text: tagline */
 .tagline {
   color: #2563eb;             /* blue accent */
   font-size: 1.2rem;          /* title size */
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 0.04em;
   margin: 0 0 12px 0;
   text-transform: uppercase;
@@ -249,13 +255,13 @@ p {
   .cv-left {
     text-align: left;
     max-width: 75%;
-    font-size: 1.3rem;
+    font-size: 1.2rem;
   }
 
   .cv-right {
     text-align: right;
     white-space: nowrap; /* Prevents dates/locations from wrapping prematurely */
-    font-size: 1.3rem;
+    font-size: 1.2rem;
   }
 
   .cv-description {
